@@ -1,6 +1,6 @@
 
 import React, { useRef, useState, useEffect } from 'react';
-import { ExternalLink, Github, Server, Database, Cloud, Shield, Network, Code, FileCode, Layout, Globe, Bot, Terminal } from 'lucide-react';
+import { ExternalLink, Github, Code, Layout, Terminal } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import MovingPixelRobot from './MovingPixelRobot';
 import cryptoChatbotImg from '@/assets/crypto-chatbot.jpg';
@@ -144,46 +144,6 @@ const ProjectsSection = () => {
       primaryIcon: <Layout className="w-20 h-20 text-cyber-neon" />,
       reverse: false
     },
-    {
-      title: "VPC Architecture for Small Business",
-      description: "Created a secure VPC architecture for a small business during a hackathon. Implemented a multi-tier network design with public and private subnets across multiple availability zones, ensuring high availability and security for the business infrastructure.",
-      tags: ["AWS VPC", "Network Security", "High Availability", "Multi-AZ", "Subnets"],
-      image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&auto=format&fit=crop",
-      demoLink: "http://squad-project-ec2elites.s3-website-us-east-1.amazonaws.com/",
-      codeLink: "https://github.com/Whitney-coded",
-      primaryIcon: <Network className="w-20 h-20 text-[#ff19f8]" />,
-      reverse: true
-    },
-    {
-      title: "Interactive Dashboard UI",
-      description: "Developed a clean, modern dashboard interface using advanced CSS techniques. The dashboard features data visualizations, responsive layouts, and a cohesive design system that ensures consistency across components.",
-      tags: ["HTML", "CSS3", "Sass", "CSS Variables", "Dark Mode"],
-      image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&auto=format&fit=crop",
-      demoLink: "#",
-      codeLink: "#",
-      primaryIcon: <FileCode className="w-20 h-20 text-cyber-neon" />,
-      reverse: false
-    },
-    {
-      title: "Serverless Multi-Tier Application",
-      description: "Designed and implemented a highly scalable serverless architecture using AWS Lambda, API Gateway, and DynamoDB with authentication via Cognito. The solution included CI/CD pipeline with AWS CodePipeline and infrastructure as code using CloudFormation.",
-      tags: ["AWS Lambda", "API Gateway", "DynamoDB", "CloudFormation", "Cognito"],
-      image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=800&auto=format&fit=crop",
-      demoLink: "#",
-      codeLink: "#",
-      primaryIcon: <Server className="w-20 h-20 text-[#ff19f8]" />,
-      reverse: true
-    },
-    {
-      title: "Multi-page Business Website",
-      description: "Built a comprehensive business website with multiple linked pages, contact forms, and responsive navigation. Utilized semantic HTML for better SEO and accessibility, with clean CSS for consistent styling.",
-      tags: ["HTML", "CSS", "Forms", "Multi-page", "SEO"],
-      image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=800&auto=format&fit=crop",
-      demoLink: "#",
-      codeLink: "#",
-      primaryIcon: <Globe className="w-20 h-20 text-cyber-neon" />,
-      reverse: false
-    }
   ];
 
   return (
